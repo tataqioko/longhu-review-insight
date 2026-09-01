@@ -6,7 +6,7 @@
 
 ## 下载与使用
 
-Windows x64 用户可在 [Releases](https://github.com/tataqioko/longhu-review-insight/releases/latest) 下载 `龙湖古寨评论采集工具_1.0.0_x64-setup.exe`。
+Windows x64 用户可在 [Releases](https://github.com/tataqioko/longhu-review-insight/releases/latest) 下载 `longhu-review-insight-1.0.0-x64-setup.exe`。
 
 双击安装后即可使用，无需自行安装 Python、Node.js、Chrome、Playwright 或 WebView2。安装包内置：
 
