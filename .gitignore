@@ -1,0 +1,30 @@
+# Node / Tauri build outputs
+node_modules/
+dist/
+.build/
+src-tauri/target/
+src-tauri/gen/
+
+# Generated offline runtime. Rebuilt by pnpm build:runtime.
+src-tauri/resources/backend/
+src-tauri/resources/node/
+src-tauri/resources/playwright/
+src-tauri/resources/semantic-model/
+src-tauri/resources/semantic-model-incomplete/
+src-tauri/resources/runtime-manifest.json
+!src-tauri/resources/.gitkeep
+
+# Local crawler state and user data
+mediacrawler/.venv/
+mediacrawler/data/
+mediacrawler/browser_data/
+mediacrawler/__pycache__/
+mediacrawler/**/__pycache__/
+mediacrawler/.pytest_cache/
+mediacrawler/.env
+mediacrawler/media_platform/tieba/test_data/
+
+# Editors and operating systems
+.DS_Store
+*.local
+*.log

@@ -1,0 +1,18 @@
+[package]
+name = "longhuguzhai-crawler"
+version = "1.0.0"
+description = "龙湖古寨评论采集与词云洞察工具"
+authors = ["tataqioko <zhong1355333@outlook.com>"]
+edition = "2021"
+license-file = "../LICENSE"
+repository = "https://github.com/tataqioko/longhu-review-insight"
+homepage = "https://github.com/tataqioko/longhu-review-insight"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+base64 = "0.22"
+tauri = { version = "2", features = [] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
