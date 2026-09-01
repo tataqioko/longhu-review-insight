@@ -122,7 +122,8 @@ try {
         | Select-Object -First 1
     if (-not $installer) { throw "NSIS installer was not generated" }
     $hash = Get-Sha256 $installer.FullName
-    "$hash  $($installer.Name)" | Set-Content -LiteralPath (Join-Path $bundleDir "SHA256SUMS.txt") -Encoding ascii
+    # Preserve the Chinese installer filename so the checksum file is usable beside the NSIS asset.
+    "$hash  $($installer.Name)" | Set-Content -LiteralPath (Join-Path $bundleDir "SHA256SUMS.txt") -Encoding utf8
 }
 finally {
     Pop-Location
